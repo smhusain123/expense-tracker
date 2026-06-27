@@ -24,7 +24,7 @@ const Login = ({onLogin, API_URL = "https://expense-tracker-backend-6fpv.onrende
   };
 
    const persistAuth = (profile, token) => {
-      const storage = rememberMe ? localStorage : sessionStorage;
+      const storage =  localStorage ;
       try {
         if(token) storage.setItem("token", token);
         if(profile) storage.setItem("user", JSON.stringify(profile));

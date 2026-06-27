@@ -723,3 +723,4 @@ export const styles = {
     expenseChange: (change) => change > 0 ? 'text-orange-600' : 'text-green-600',
   },
 };
+ 

@@ -6,7 +6,7 @@ import {Info, Activity, ArrowDown, ArrowUp, Car, Clock, CreditCard, DollarSign, 
 import axios from "axios";
 import { data, Outlet } from "react-router-dom";
 
-const API_BASE = "https://expense-tracker-backend-6fpv.onrender.com";
+const API_BASE = "https://expense-tracker-backend-6fpv.onrender.com/api";
 const CATEGORY_ICONS = {
   Food: <Utensils className="w-4 h-4" />,
   Housing: <Home className="w-4 h-4" />,
